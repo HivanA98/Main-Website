@@ -23,6 +23,12 @@ TITLE_MAX = 65          # beyond this Google usually truncates in results
 DESC_MIN, DESC_MAX = 70, 165
 
 errors, warnings = [], []
+CANONICAL_ALIASES = {
+    "academic/publication/index.html",
+    "academic/publication/in-silico-characterization-of-lysis-and-host-recognition-modules-in-staphylococcus-aureus-bacteriophage-genomes/index.html",
+    "academic/publication/literature-review-on-the-therapeutic-potential-of-bacteriophages-against-resistant-staphylococcus-aureus/index.html",
+    "qa-engineer/portfolio/index.html",
+}
 
 
 def read(path):
@@ -44,7 +50,8 @@ def indexable_pages():
                 continue          # verification file / error page
             if rel in ("kaiwa/index.html", "kaiwa-keigo/index.html"):
                 continue          # redirect stubs for the moved paths
-            out.append(rel)
+            if rel not in CANONICAL_ALIASES:
+                out.append(rel)
     return sorted(out)
 
 
@@ -77,6 +84,22 @@ def warn(page, msg):
 
 pages = indexable_pages()
 titles, descs, canons = {}, {}, {}
+
+for rel in sorted(CANONICAL_ALIASES):
+    if not os.path.isfile(os.path.join(ROOT, rel)):
+        err(rel, "missing alias page")
+        continue
+    target = rel.replace("academic/publication/", "academic/").replace(
+        "qa-engineer/portfolio/", "qa-engineer/"
+    )
+    if target not in pages:
+        err(rel, "alias target is not an indexable page")
+    html = read(rel)
+    target_url = url_for(target)
+    if attr(html, r'<link rel="canonical" href="([^"]+)"') != target_url:
+        err(rel, "alias must specify canonical URL %s" % target_url)
+    if prop(html, "og:url") != target_url:
+        err(rel, "alias must specify og:url %s" % target_url)
 
 for rel in pages:
     html = read(rel)

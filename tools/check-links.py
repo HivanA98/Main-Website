@@ -24,7 +24,7 @@ DOMAIN = "ivan-armadi-hasugian.my.id"
 
 PAGES = [
     "index.html",
-    "portfolio/index.html",
+    "qa-engineer/index.html",
     "qa-tools/index.html",
     "qa-tools/cypress/index.html",
     "qa-tools/robot-framework/index.html",
@@ -32,9 +32,9 @@ PAGES = [
     "data-science/index.html",
     "data-science/gold-challenge/index.html",
     "data-science/platinum-challenge/index.html",
-    "publication/index.html",
-    "publication/literature-review-on-the-therapeutic-potential-of-bacteriophages-against-resistant-staphylococcus-aureus/index.html",
-    "publication/in-silico-characterization-of-lysis-and-host-recognition-modules-in-staphylococcus-aureus-bacteriophage-genomes/index.html",
+    "academic/index.html",
+    "academic/literature-review-on-the-therapeutic-potential-of-bacteriophages-against-resistant-staphylococcus-aureus/index.html",
+    "academic/in-silico-characterization-of-lysis-and-host-recognition-modules-in-staphylococcus-aureus-bacteriophage-genomes/index.html",
     "training/index.html",
     "training/arabic/index.html",
     "training/korean/index.html",
@@ -107,8 +107,8 @@ for page in PAGES:
                           % (page, ref))
 
 # ---------------------------------------------------------------- 2. css url()
-CSS = ["assets/css/site.css", "assets/css/portfolio.css",
-       "assets/css/publication.css", "assets/css/icons.css",
+CSS = ["assets/css/site.css", "assets/css/qa-engineer.css",
+       "assets/css/academic.css", "assets/css/icons.css",
        "assets/css/kaiwa.css", "assets/css/keigo.css"]
 
 for css in CSS:
@@ -187,7 +187,7 @@ if navs:
 # active marker: exactly one per page, pointing at that page
 EXPECTED_ACTIVE = {
     "index.html": "/",
-    "portfolio/index.html": "/portfolio/",
+    "qa-engineer/index.html": "/qa-engineer/",
     "qa-tools/index.html": "/qa-tools/",
     "qa-tools/cypress/index.html": "/qa-tools/",
     "qa-tools/robot-framework/index.html": "/qa-tools/",
@@ -195,9 +195,9 @@ EXPECTED_ACTIVE = {
     "data-science/index.html": "/data-science/",
     "data-science/gold-challenge/index.html": "/data-science/",
     "data-science/platinum-challenge/index.html": "/data-science/",
-    "publication/index.html": "/publication/",
-    "publication/literature-review-on-the-therapeutic-potential-of-bacteriophages-against-resistant-staphylococcus-aureus/index.html": "/publication/",
-    "publication/in-silico-characterization-of-lysis-and-host-recognition-modules-in-staphylococcus-aureus-bacteriophage-genomes/index.html": "/publication/",
+    "academic/index.html": "/academic/",
+    "academic/literature-review-on-the-therapeutic-potential-of-bacteriophages-against-resistant-staphylococcus-aureus/index.html": "/academic/",
+    "academic/in-silico-characterization-of-lysis-and-host-recognition-modules-in-staphylococcus-aureus-bacteriophage-genomes/index.html": "/academic/",
     "training/index.html": "/training/",
     "training/arabic/index.html": "/training/",
     "training/korean/index.html": "/training/",

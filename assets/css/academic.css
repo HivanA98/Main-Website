@@ -97,14 +97,14 @@
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.04em;
-  text-transform: lowercase;
+  text-transform: none;
   white-space: nowrap;
 }
 
 .status-published { color: #4fbf85; }
 .status-ahead     { color: #4fa3d1; }
 .status-review    { color: #e8b23a; }
-.status-prep      { color: #9c9cab; }
+.status-preprint  { color: #9c9cab; }
 
 /* ---------- keterangan status ---------- */
 
