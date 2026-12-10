@@ -215,7 +215,7 @@ h2.section-title { margin-bottom: 0; line-height: inherit; }
 }
 
 .edu-publication { margin-top: 1.2rem; padding-top: 1rem; border-top: 1px solid rgba(255, 255, 255, 0.1); display: flex; gap: 12px; align-items: flex-start; }
-.edu-publication i { color: var(--accent-purple); font-size: 1.1rem; margin-top: 2px; }
+.edu-publication > i { color: var(--accent-purple); font-size: 1.1rem; margin-top: 2px; }
 .pub-content { font-size: 0.9rem; line-height: 1.5; color: #d1d1d6; }
 .pub-label { display: block; font-size: 0.8rem; font-weight: 700; color: var(--text-muted); margin-bottom: 4px; text-transform: uppercase; letter-spacing: 1px; }
 .pub-link { color: var(--accent-red); text-decoration: none; font-weight: 600; transition: all 0.3s ease; }
