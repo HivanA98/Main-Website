@@ -23,11 +23,17 @@ TITLE_MAX = 65          # beyond this Google usually truncates in results
 DESC_MIN, DESC_MAX = 70, 165
 
 errors, warnings = [], []
-CANONICAL_ALIASES = {
-    "academic/publication/index.html",
-    "academic/publication/in-silico-characterization-of-lysis-and-host-recognition-modules-in-staphylococcus-aureus-bacteriophage-genomes/index.html",
-    "academic/publication/literature-review-on-the-therapeutic-potential-of-bacteriophages-against-resistant-staphylococcus-aureus/index.html",
-    "qa-engineer/portfolio/index.html",
+# Old URLs kept alive as redirect stubs: each must point at the page that
+# replaced it, by canonical and by meta refresh. They are not indexable pages.
+REDIRECT_STUBS = {
+    "kaiwa/index.html": "training/kaiwa/index.html",
+    "kaiwa-keigo/index.html": "training/kaiwa-keigo/index.html",
+    "academic/publication/index.html": "academic/index.html",
+    "academic/publication/in-silico-characterization-of-lysis-and-host-recognition-modules-in-staphylococcus-aureus-bacteriophage-genomes/index.html":
+        "academic/in-silico-characterization-of-lysis-and-host-recognition-modules-in-staphylococcus-aureus-bacteriophage-genomes/index.html",
+    "academic/publication/literature-review-on-the-therapeutic-potential-of-bacteriophages-against-resistant-staphylococcus-aureus/index.html":
+        "academic/literature-review-on-the-therapeutic-potential-of-bacteriophages-against-resistant-staphylococcus-aureus/index.html",
+    "qa-engineer/portfolio/index.html": "qa-engineer/index.html",
 }
 
 
@@ -48,9 +54,7 @@ def indexable_pages():
             rel = rel.replace("\\", "/")
             if rel.startswith("google") or rel == "404.html":
                 continue          # verification file / error page
-            if rel in ("kaiwa/index.html", "kaiwa-keigo/index.html"):
-                continue          # redirect stubs for the moved paths
-            if rel not in CANONICAL_ALIASES:
+            if rel not in REDIRECT_STUBS:
                 out.append(rel)
     return sorted(out)
 
@@ -85,21 +89,20 @@ def warn(page, msg):
 pages = indexable_pages()
 titles, descs, canons = {}, {}, {}
 
-for rel in sorted(CANONICAL_ALIASES):
+for rel, target in sorted(REDIRECT_STUBS.items()):
     if not os.path.isfile(os.path.join(ROOT, rel)):
-        err(rel, "missing alias page")
+        err(rel, "missing redirect stub")
         continue
-    target = rel.replace("academic/publication/", "academic/").replace(
-        "qa-engineer/portfolio/", "qa-engineer/"
-    )
     if target not in pages:
-        err(rel, "alias target is not an indexable page")
+        err(rel, "redirect target %s is not an indexable page" % target)
     html = read(rel)
     target_url = url_for(target)
+    target_path = target_url[len(SITE):]
     if attr(html, r'<link rel="canonical" href="([^"]+)"') != target_url:
-        err(rel, "alias must specify canonical URL %s" % target_url)
-    if prop(html, "og:url") != target_url:
-        err(rel, "alias must specify og:url %s" % target_url)
+        err(rel, "stub must specify canonical URL %s" % target_url)
+    refresh = attr(html, r'<meta http-equiv="refresh" content="0; url=([^"]+)"')
+    if refresh != target_path:
+        err(rel, "stub must meta-refresh to %s, found %r" % (target_path, refresh))
 
 for rel in pages:
     html = read(rel)
