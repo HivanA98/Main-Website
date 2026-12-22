@@ -137,12 +137,12 @@ var PROJECTS = [
     type: TYPE_BIOINFO,
     badges: [],
     title: "PHORGELA \u2014 Bacteriophage Genomics Platform",
-    desc: "The official stable release line of the in-silico pipeline behind my published phage genomics work: a therapeutic capability profile per phage and an anti-phage defensome per host, run over a declared study panel of 947 phage genomes in 15 host arms and 171 reference host genomes.",
-    tags: ["Python", "Biopython", "pandas", "Docker", "Comparative genomics"],
+    desc: "The official stable release line of the in-silico pipeline behind my published phage genomics work: staged comparative characterisation of phage genomes, run over a declared study panel of 947 phage genomes in 15 host arms and 171 reference host genomes.",
+    tags: ["Python", "Biopython", "pandas", "Comparative genomics"],
     features: [
       "Every value reported in a four-state vocabulary (present, absent, not_examined, not_applicable), never present-or-absent",
       "Each release is the version of record for one publication; current release PHORGELA 1.0",
-      "Staged pipeline S1 to S11, with the stages that call external engines running in Docker",
+      "Released scope is stages S1 to S7: genome statistics, lysis and host-recognition audits, terminase phylogeny, tRNA and codon usage",
       "Open release covers four of the fifteen host arms: S. aureus, E. coli, Salmonella enterica and Alcaligenes faecalis"
     ],
     link: { href: "/academic/phorgela/",

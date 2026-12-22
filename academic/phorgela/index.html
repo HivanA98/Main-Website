@@ -5,7 +5,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https://github.com; connect-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PHORGELA — bacteriophage genomics platform — Ivan Armadi Hasugian</title>
-  <meta name="description" content="PHORGELA, the official stable release line of my bacteriophage genomics pipeline: a therapeutic capability profile per phage and an anti-phage defensome per host.">
+  <meta name="description" content="PHORGELA, the official stable release line of my bacteriophage genomics pipeline: staged comparative characterisation of phage genomes, released as stages S1 to S7.">
   <meta name="author" content="Ivan Armadi Hasugian">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0d0d12">
@@ -16,12 +16,12 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://ivan-armadi-hasugian.my.id/academic/phorgela/">
   <meta property="og:title" content="PHORGELA — bacteriophage genomics platform">
-  <meta property="og:description" content="The official stable release line of the in-silico pipeline behind my published phage genomics work. Current release: PHORGELA 1.0.">
+  <meta property="og:description" content="The official stable release line of the in-silico pipeline behind my published phage genomics work. Current release: PHORGELA 1.0, stages S1 to S7.">
   <meta property="og:image" content="https://ivan-armadi-hasugian.my.id/assets/og-image.jpg">
   <meta property="og:image:alt" content="Ivan Armadi Hasugian, QA Engineer">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="PHORGELA — bacteriophage genomics platform">
-  <meta name="twitter:description" content="The official stable release line of the in-silico pipeline behind my published phage genomics work. Current release: PHORGELA 1.0.">
+  <meta name="twitter:description" content="The official stable release line of the in-silico pipeline behind my published phage genomics work. Current release: PHORGELA 1.0, stages S1 to S7.">
   <meta name="twitter:image" content="https://ivan-armadi-hasugian.my.id/assets/og-image.jpg">
   <meta name="twitter:image:alt" content="Ivan Armadi Hasugian, QA Engineer">
 
@@ -69,11 +69,10 @@
   "@type": "SoftwareSourceCode",
   "name": "PHORGELA",
   "alternateName": "Predictive Host-Informed Orchestration of Genome Engineering with Layered Arms",
-  "description": "In-silico pipeline for bacteriophage therapeutic characterisation over a declared panel of phage and reference host genomes.",
+  "description": "In-silico pipeline for comparative characterisation of bacteriophage genomes over a declared panel of phage and reference host genomes.",
   "softwareVersion": "1.0",
   "programmingLanguage": "Python",
-  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
-  "codeRepository": "https://github.com/HivanA98/Bacteriophage-In-Silico-S8-S9-S10-PHORGE-DBTL",
+  "codeRepository": "https://doi.org/10.5281/zenodo.21988477",
   "author": {
     "@type": "Person",
     "name": "Ivan Armadi Hasugian",
@@ -126,11 +125,15 @@
           <p class="paper-authors">Predictive Host-Informed Orchestration of Genome Engineering with Layered Arms</p>
           <p class="paper-affil">Official stable release line &middot; developed and maintained by Ivan Armadi Hasugian &middot; Master's Programme in Biotechnology, Universitas Jember, Indonesia</p>
 
+          <!-- TAUTAN RILIS. Repo GitHub PHORGELA masih private dan sedang dikerjakan,
+               jadi belum dipasang di sini: tautan ke repo private hanya memberi 404
+               kepada pengunjung. Begitu repo publik dan DOI Zenodo untuk 1.0 terbit,
+               tambahkan satu baris <a class="act" ...> di dalam blok ini, dan perbarui
+               "codeRepository" di JSON-LD SoftwareSourceCode di atas. -->
           <div class="paper-actions">
-            <a class="act act-primary" href="https://github.com/HivanA98/Bacteriophage-In-Silico-S8-S9-S10-PHORGE-DBTL" rel="noopener">PHORGELA 1.0 on GitHub</a>
-            <a class="act" href="https://github.com/HivanA98/Bacteriophage-In-Silico-S1-S7" rel="noopener">Stages S1&ndash;S7</a>
-            <a class="act" href="https://doi.org/10.5281/zenodo.21988477" rel="noopener">Archived release on Zenodo</a>
-            <a class="act" href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">GPL-3.0-or-later</a>
+            <a class="act act-primary" href="https://doi.org/10.5281/zenodo.21988477" rel="noopener">Archived code and data on Zenodo</a>
+            <a class="act" href="https://orcid.org/0009-0006-7501-891X" rel="noopener">ORCID</a>
+            <a class="act" href="/academic/">Publications</a>
           </div>
         </div>
       </header>
@@ -146,14 +149,20 @@
               code a reader can obtain.
             </p>
             <p>
-              The pipeline runs staged analyses over deposited genome annotation, reconciling
-              four annotation sources per genome &mdash; the depositor's own record plus Pharokka,
-              Phold and Phynteny &mdash; rather than trusting any single one. The study panel it is
-              run over is 947 phage genomes in 15 host arms and 171 reference host genomes; for
-              each phage it computes a five-axis Therapeutic Capability Profile, and for each
-              host an anti-phage defensome. Those genomes are declared and versioned in a
-              separate data repository, not shipped with the code, and the openly released
-              version of the platform carries four of the fifteen arms rather than all of them.
+              What is released is the characterisation pipeline, stages S1 to S7: genome
+              statistics, the lysis-module audit for endolysin, holin and spanin candidates,
+              host-recognition and receptor-binding proteins, large terminase subunit
+              phylogeny, tRNA and codon usage. Later stages exist in my working tree and are
+              held back for research still in progress.
+            </p>
+            <p>
+              The pipeline runs over deposited genome annotation, reconciling four annotation
+              sources per genome &mdash; the depositor's own record plus Pharokka, Phold and
+              Phynteny &mdash; rather than trusting any single one. The declared study panel is
+              947 phage genomes in 15 host arms with 171 reference host genomes; the openly
+              released version carries four of those arms rather than all of them, and the
+              genomes themselves are declared and versioned separately rather than shipped
+              with the code.
             </p>
           </div>
         </div>
@@ -213,33 +222,32 @@
           </dl>
           <p class="paper-licence">
             The distinction is load-bearing, not pedantry: collapsing <i>not_examined</i> into
-            <i>absent</i> manufactures false negatives. The audit log in the repository records
-            each time that was caught, with the measurement that caught it.
+            <i>absent</i> manufactures false negatives. It is applied stage by stage, most
+            visibly in the tRNA axis, where a genome whose record could not be parsed is marked
+            <i>not_examined</i> and written to a companion file instead of being counted as a
+            zero, and the denominator for that arm is reported accordingly. A stage that has not
+            run must not leave behind an artefact shaped like one that has.
           </p>
         </div>
       </section>
 
       <section class="paper-section" aria-labelledby="glance">
         <div class="wrap">
-          <h2 id="glance">PHORGELA 1.0 at a glance</h2>
+          <h2 id="glance">What PHORGELA 1.0 releases</h2>
           <div class="research-lead" lang="en">
             <p>
-              PHORGELA 1.0 covers stages S8 to S11 &mdash; the host defensome, the phage
-              anti-defence repertoire, the capability profile and the table export &mdash; with
-              stages S1 to S7 kept in their own repository and feeding this one. The
-              design&ndash;build&ndash;test&ndash;learn layer is not part of 1.0; it is scoped to a later
-              release.
+              PHORGELA 1.0 is organised for a fresh checkout rather than for daily work. It is
+              limited to four of the fifteen host arms &mdash; <i>Staphylococcus aureus</i>,
+              <i>Escherichia coli</i>, <i>Salmonella enterica</i> and <i>Alcaligenes
+              faecalis</i> &mdash; and each of those carries one example phage and one example
+              host genome, so the pipeline runs end to end without the full panel. The remaining
+              eleven arms are declared but not shipped.
             </p>
             <p>
-              The release repository is organised for a fresh checkout rather than for daily
-              work. The openly released version is limited to four of the fifteen host arms
-              &mdash; <i>Staphylococcus aureus</i>, <i>Escherichia coli</i>, <i>Salmonella
-              enterica</i> and <i>Alcaligenes faecalis</i> &mdash; and each of those carries one
-              example phage and one example host genome, so the pipeline runs end to end on a
-              clone without the full panel. The remaining eleven arms are declared but not
-              shipped. Reproducing the published figures means fetching the declared panel from
-              the data repository first; the genomes belong to NCBI rather than to this project,
-              so no release ships them.
+              Reproducing the published figures means fetching the declared panel from NCBI
+              first: those genomes belong to NCBI rather than to this project, so no release
+              ships them. The archived deposit on Zenodo carries the code and the input files
+              behind the published comparative genomics study.
             </p>
           </div>
         </div>
@@ -250,7 +258,7 @@
           <h2 id="stack">Stack</h2>
           <dl class="method-grid">
             <div>
-              <dt>Host side</dt>
+              <dt>Code</dt>
               <dd>
                 <ul class="chips">
                   <li class="chip">Python 3.10+</li>
@@ -261,23 +269,19 @@
               </dd>
             </div>
             <div>
-              <dt>Container side</dt>
+              <dt>Annotation sources</dt>
               <dd>
                 <ul class="chips">
-                  <li class="chip">Docker</li>
-                  <li class="chip">DefenseFinder</li>
+                  <li class="chip">Deposited record</li>
                   <li class="chip">Pharokka</li>
                   <li class="chip">Phold</li>
                   <li class="chip">Phynteny</li>
-                  <li class="chip">tRNAscan-SE</li>
-                  <li class="chip">InterProScan</li>
-                  <li class="chip">IQ-TREE</li>
                 </ul>
               </dd>
             </div>
             <div>
               <dt>Manual by design</dt>
-              <dd>Three steps in stages S1 to S7 stop on purpose: the pipeline says what to submit to tRNAscan-SE, InterProScan or MAFFT, and resumes from the file you download.</dd>
+              <dd>Three steps stop on purpose: the pipeline says what to submit to tRNAscan-SE, InterProScan or MAFFT, and resumes from the file you download.</dd>
             </div>
           </dl>
         </div>
@@ -290,14 +294,14 @@
             Pipeline outputs are predictions of domain presence from deposited annotation. They
             are priors for phage selection and for wet-lab hypothesis generation, not phenotypic
             findings. Where a result is new, it is reported as not yet described for this group
-            rather than as a first. Capability figures carry their own denominator: 947 declared
-            accessions resolve to 919 distinct sequences, and the citation note in the repository
-            records which denominator belongs to which figure.
+            rather than as a first. Every figure carries the denominator it was computed over,
+            because a count over declared accessions and a count over distinct sequences are not
+            the same number.
           </p>
 
           <nav class="paper-nav" aria-label="Page navigation">
             <a class="act" href="/academic/">&larr; Research and publications</a>
-            <a class="act" href="https://github.com/HivanA98/Bacteriophage-In-Silico-Data" rel="noopener">Genome data repository &rarr;</a>
+            <a class="act" href="https://doi.org/10.5281/zenodo.21988477" rel="noopener">Archived deposit on Zenodo &rarr;</a>
           </nav>
         </div>
       </section>
