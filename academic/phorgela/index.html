@@ -152,7 +152,8 @@
               run over is 947 phage genomes in 15 host arms and 171 reference host genomes; for
               each phage it computes a five-axis Therapeutic Capability Profile, and for each
               host an anti-phage defensome. Those genomes are declared and versioned in a
-              separate data repository, not shipped with the code.
+              separate data repository, not shipped with the code, and the openly released
+              version of the platform carries four of the fifteen arms rather than all of them.
             </p>
           </div>
         </div>
@@ -231,11 +232,14 @@
             </p>
             <p>
               The release repository is organised for a fresh checkout rather than for daily
-              work: the download carries four host profiles, each with one example phage and
-              one example host genome, so the pipeline runs end to end on a clone without the
-              full panel. Reproducing the published figures means fetching the declared panel
-              from the data repository first; the genomes belong to NCBI rather than to this
-              project, so no release ships them.
+              work. The openly released version is limited to four of the fifteen host arms
+              &mdash; <i>Staphylococcus aureus</i>, <i>Escherichia coli</i>, <i>Salmonella
+              enterica</i> and <i>Alcaligenes faecalis</i> &mdash; and each of those carries one
+              example phage and one example host genome, so the pipeline runs end to end on a
+              clone without the full panel. The remaining eleven arms are declared but not
+              shipped. Reproducing the published figures means fetching the declared panel from
+              the data repository first; the genomes belong to NCBI rather than to this project,
+              so no release ships them.
             </p>
           </div>
         </div>

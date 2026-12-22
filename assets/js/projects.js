@@ -142,7 +142,8 @@ var PROJECTS = [
     features: [
       "Every value reported in a four-state vocabulary (present, absent, not_examined, not_applicable), never present-or-absent",
       "Each release is the version of record for one publication; current release PHORGELA 1.0",
-      "Staged pipeline S1 to S11, with the stages that call external engines running in Docker"
+      "Staged pipeline S1 to S11, with the stages that call external engines running in Docker",
+      "Open release covers four of the fifteen host arms: S. aureus, E. coli, Salmonella enterica and Alcaligenes faecalis"
     ],
     link: { href: "/academic/phorgela/",
             icon: "fas fa-diagram-project", label: "View platform" }
