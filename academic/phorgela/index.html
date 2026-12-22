@@ -187,11 +187,15 @@
             </div>
             <div>
               <dt>S4 &middot; endolysin extraction</dt>
-              <dd>Endolysin candidates with their domain architecture, and a companion stage that measures domain identity between them.</dd>
+              <dd>Endolysin candidates and their domain architecture. The stage runs twice, once before the InterProScan submission and once after it, so the domain assignments join the candidates already found.</dd>
+            </div>
+            <div>
+              <dt>S4c &middot; domain identity</dt>
+              <dd>Pairwise identity between endolysins, computed <b>per domain</b> rather than over the whole protein, because a modular enzyme can be near-identical in its catalytic domain and varied in its binding domain, and a full-length matrix averages the two away. Writes the domain regions, one identity matrix per domain and a summary. Its domain set is derived from <i>Staphylococcus aureus</i> endolysins, so outside that arm it writes a scope notice instead of numbers.</dd>
             </div>
             <div>
               <dt>S5 &middot; RBP extraction</dt>
-              <dd>Receptor-binding protein candidates and the domains they carry.</dd>
+              <dd>Receptor-binding protein candidates and the domains they carry, run either side of the InterProScan submission in the same way as S4.</dd>
             </div>
             <div>
               <dt>S6 &middot; tRNA analysis</dt>
@@ -199,7 +203,11 @@
             </div>
             <div>
               <dt>S7 &middot; codon and tRNA coverage</dt>
-              <dd>Codon usage against the host reference, and a calibration status label. Where no calibration level can be claimed, the stage says so instead of printing a figure.</dd>
+              <dd>Host codon usage and a calibration status label. Where no calibration level can be claimed, the stage says so instead of printing a figure.</dd>
+            </div>
+            <div>
+              <dt>S7b &middot; phage codon usage</dt>
+              <dd>The other half of the comparison: relative synonymous codon usage per phage, the phage-by-codon matrix beside the host column, and per phage its similarity to the host as Pearson r and Spearman rho with GC3 and the codon count behind each.</dd>
             </div>
           </dl>
         </div>
