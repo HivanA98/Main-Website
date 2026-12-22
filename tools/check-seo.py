@@ -34,6 +34,7 @@ REDIRECT_STUBS = {
     "academic/publication/literature-review-on-the-therapeutic-potential-of-bacteriophages-against-resistant-staphylococcus-aureus/index.html":
         "academic/literature-review-on-the-therapeutic-potential-of-bacteriophages-against-resistant-staphylococcus-aureus/index.html",
     "qa-engineer/portfolio/index.html": "qa-engineer/index.html",
+    "academic/phorgela/index.html": "phorgela/index.html",
 }
 
 
