@@ -145,7 +145,7 @@ var PROJECTS = [
       "Released scope is stages S1 to S7: genome statistics, lysis and host-recognition audits, terminase phylogeny, tRNA and codon usage",
       "Open release covers four host arms: S. aureus, E. coli, Salmonella enterica and Alcaligenes faecalis"
     ],
-    link: { href: "/academic/phorgela/",
+    link: { href: "/phorgela/",
             icon: "fas fa-diagram-project", label: "View platform" }
   }
 
