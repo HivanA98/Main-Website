@@ -136,15 +136,17 @@ var PROJECTS = [
     category: "other",
     type: TYPE_BIOINFO,
     badges: [],
-    title: "Bioinformatics: Bacteriophage Genome Pipeline",
-    desc: "Built Python-based batch pipelines for automated extraction, validation, classification, and processing of genomic datasets, designed to scale across 1,000+ genome files.",
-    tags: ["Python", "Biopython", "pandas", "Docker", "Linux", "Git"],
+    title: "PHORGELA \u2014 Bacteriophage Genomics Platform",
+    desc: "The official stable release line of the in-silico pipeline behind my published phage genomics work: staged comparative characterisation of phage genomes, run over a declared study panel of 947 phage genomes in 15 host arms and 171 reference host genomes.",
+    tags: ["Python", "Biopython", "pandas", "MAFFT", "IQ-TREE 2", "VIRIDIC"],
     features: [
-      "Automated genomic data extraction and classification",
-      "Designed to scale across 1,000+ genome files"
+      "Every value reported in a four-state vocabulary (present, absent, not_examined, not_applicable), never present-or-absent",
+      "Each release is the version of record for one publication; current release PHORGELA 1.0",
+      "Released scope is stages S1 to S7: genome statistics, lysis and host-recognition audits, terminase phylogeny, tRNA and codon usage",
+      "Open release covers four of the fifteen host arms: S. aureus, E. coli, Salmonella enterica and Alcaligenes faecalis"
     ],
-    link: { href: "https://doi.org/10.5281/zenodo.21988477",
-            icon: "fas fa-external-link-alt", label: "View on Zenodo" }
+    link: { href: "/academic/phorgela/",
+            icon: "fas fa-diagram-project", label: "View platform" }
   }
 
   /* ----------------------------------------------------------

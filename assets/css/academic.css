@@ -422,3 +422,44 @@
 @media (prefers-reduced-motion: reduce) {
   .pub-photo::before { animation: none; }
 }
+
+/* ---------- daftar tahap dan daftar versi (halaman PHORGELA) ----------
+   Dua kolom tetap: label di kiri, keterangan di kanan, satu baris per
+   entri. Dipakai untuk urutan tahap S1-S7 dan tabel Requirements, yang
+   dua-duanya terbaca sebagai baris berurutan, bukan sebagai kartu.     */
+
+.row-list {
+  margin: 0;
+  border-top: 1px solid var(--page-line, rgba(255, 255, 255, 0.08));
+}
+
+.row-list > div {
+  display: grid;
+  grid-template-columns: minmax(170px, 230px) 1fr;
+  gap: 0.35rem 1.75rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--page-line, rgba(255, 255, 255, 0.08));
+}
+
+.row-list dt {
+  margin: 0;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #6f6f80;
+  align-self: baseline;
+}
+
+.row-list dd {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.row-list dd a { color: #f0889a; text-decoration: none; }
+.row-list dd a:hover { text-decoration: underline; }
+
+@media (max-width: 640px) {
+  .row-list > div { grid-template-columns: 1fr; }
+}
