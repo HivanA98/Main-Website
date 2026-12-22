@@ -138,7 +138,7 @@ var PROJECTS = [
     badges: [],
     title: "PHORGELA \u2014 Bacteriophage Genomics Platform",
     desc: "The official stable release line of the in-silico pipeline behind my published phage genomics work: staged comparative characterisation of phage genomes, run over a declared study panel of 947 phage genomes in 15 host arms and 171 reference host genomes.",
-    tags: ["Python", "Biopython", "pandas", "Comparative genomics"],
+    tags: ["Python", "Biopython", "pandas", "MAFFT", "IQ-TREE 2", "VIRIDIC"],
     features: [
       "Every value reported in a four-state vocabulary (present, absent, not_examined, not_applicable), never present-or-absent",
       "Each release is the version of record for one publication; current release PHORGELA 1.0",

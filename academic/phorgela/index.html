@@ -280,10 +280,43 @@
               </dd>
             </div>
             <div>
-              <dt>Manual by design</dt>
-              <dd>Three steps stop on purpose: the pipeline says what to submit to tRNAscan-SE, InterProScan or MAFFT, and resumes from the file you download.</dd>
+              <dt>Alignment, trees and comparison</dt>
+              <dd>
+                <ul class="chips">
+                  <li class="chip">MAFFT</li>
+                  <li class="chip">IQ-TREE 2</li>
+                  <li class="chip">MEGA</li>
+                  <li class="chip">iTOL</li>
+                  <li class="chip">tRNAscan-SE</li>
+                  <li class="chip">InterProScan</li>
+                  <li class="chip">VIRIDIC</li>
+                </ul>
+              </dd>
             </div>
           </dl>
+
+          <h3>Where the pipeline stops on purpose</h3>
+          <div class="research-lead" lang="en">
+            <p>
+              Three steps hand over to a service rather than guess: the pipeline writes what
+              to submit to tRNAscan-SE, InterProScan or the MAFFT web server, and resumes from
+              the file you download. MAFFT is also called directly, in the endolysin domain
+              identity stage, when it is on the PATH.
+            </p>
+            <p>
+              The terminase phylogeny is a chain of four steps. The extraction stage writes
+              one combined large terminase subunit FASTA, MAFFT aligns it, <b>IQ-TREE 2 builds
+              the tree</b> with ModelFinder and ultrafast bootstrap, and MEGA and iTOL only
+              display the result. At around 150 taxa the tree is not
+              recomputed in MEGA, so the figure is exactly the IQ-TREE result.
+            </p>
+            <p>
+              VIRIDIC sits beside the pipeline rather than inside it. No stage reads its
+              output: intergenomic similarity is computed in a separate run and used as a
+              taxonomic comparator against the pipeline's own calls, which is why the profiles
+              mark those blocks descriptive only.
+            </p>
+          </div>
         </div>
       </section>
 
