@@ -463,3 +463,17 @@
 @media (max-width: 640px) {
   .row-list > div { grid-template-columns: 1fr; }
 }
+
+/* Citation block: the archive DOI spelled out for copying. */
+.paper-cite {
+  margin: 0 0 1.1rem;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--page-line);
+  border-left: 3px solid rgba(122, 27, 126, 0.7);
+  border-radius: 8px;
+  background: var(--page-surface);
+  font-size: 0.93rem;
+  line-height: 1.7;
+  color: #d8d8e2;
+  overflow-wrap: anywhere;
+}
