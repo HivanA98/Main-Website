@@ -216,11 +216,11 @@
           <dl class="row-list">
             <div>
               <dt>Phage Characterization Toolkit V.3.2.2</dt>
-              <dd>Lysis and host-recognition modules across 22 <i>Staphylococcus aureus</i> phage genomes, published in <i>Mem&oacute;rias do Instituto Oswaldo Cruz</i>. <a href="https://github.com/HivanA98/In-silico-characterization-of-lysis-and-host-recognition-modules-in-S.-aureus-bacteriophage-genomes" rel="noopener">Code and data</a>.</dd>
+              <dd>Lysis and host-recognition modules across 22 <i>Staphylococcus aureus</i> phage genomes, published in <i>Mem&oacute;rias do Instituto Oswaldo Cruz</i>. <a href="https://github.com/HivanA98/In-silico-characterization-of-lysis-and-host-recognition-modules-in-S.-aureus-bacteriophage-genomes" rel="noopener">Code and data</a>, archived as <a href="https://doi.org/10.5281/zenodo.21988477" rel="noopener">v3.2.3-MIOC-revision</a>.</dd>
             </div>
             <div>
               <dt>Phage Characterization Toolkit V.5.2</dt>
-              <dd>Comparative genomics of a 15-phage panel with reported biofilm outcomes, submitted to <i>Mem&oacute;rias do Instituto Oswaldo Cruz</i>. <a href="https://github.com/HivanA98/Comparative-Genomic-Characterisation-of-S.aureus-Bacteriophages-with-Reported-Biofilm-Outcomes" rel="noopener">Code and data</a>.</dd>
+              <dd>Comparative genomics of a 15-phage panel with reported biofilm outcomes, submitted to <i>Mem&oacute;rias do Instituto Oswaldo Cruz</i>. <a href="https://github.com/HivanA98/Comparative-Genomic-Characterisation-of-S.aureus-Bacteriophages-with-Reported-Biofilm-Outcomes" rel="noopener">Code and data</a>, <a href="https://doi.org/10.5281/zenodo.25172487" rel="noopener">archived on Zenodo</a>.</dd>
             </div>
             <div>
               <dt>PHORGELA 1.0 &mdash; current release</dt>
@@ -233,6 +233,55 @@
             begin with this release, so 1.0 is the first stable release under the new name
             rather than a step back from V.5.2.
           </p>
+        </div>
+      </section>
+
+      <section class="paper-section" aria-labelledby="provenance">
+        <div class="wrap">
+          <h2 id="provenance">Provenance and lineage</h2>
+          <div class="research-lead" lang="en">
+            <p>
+              The results shipped with PHORGELA 1.0 were produced by tag <code>V.1.0.0</code>,
+              commit <code>81a924f</code>, engine string
+              <code>phagecore 3.0.0 (phase-2-multihost; PHORGELA 1.0)</code>, run on 28 December
+              2026 under Python 3.10.9 with Biopython 1.89 and pandas 2.3.3. Every manifest
+              carries its own run time, script version, profile, engine version and interpreter
+              versions, so a reader can tell which run produced which table without taking this
+              paragraph on trust.
+            </p>
+          </div>
+          <dl class="row-list">
+            <div>
+              <dt>NC_005880.2</dt>
+              <dd><i>Staphylococcus</i> phage K, against reference host NC_007795.1.</dd>
+            </div>
+            <div>
+              <dt>AF158101.6</dt>
+              <dd><i>Escherichia</i> phage T4, against reference host NC_000913.</dd>
+            </div>
+            <div>
+              <dt>OR001929.1</dt>
+              <dd><i>Salmonella</i> phage SP_4, against reference host NC_003197.</dd>
+            </div>
+            <div>
+              <dt>PV550095.1</dt>
+              <dd><i>Alcaligenes</i> phage Afa-NA1, against reference host NZ_CP013119.1.</dd>
+            </div>
+          </dl>
+          <div class="research-lead" lang="en">
+            <p>
+              PHORGELA 1.0 is an improvement on two earlier releases that carried a different
+              name, Phage Characterization Toolkit. The release behind the biofilm comparative
+              study is archived as
+              <a href="https://doi.org/10.5281/zenodo.25172487" rel="noopener">Phage
+              Characterization Toolkit v5.2</a>, and the release behind the study before it as
+              <a href="https://doi.org/10.5281/zenodo.21988477" rel="noopener">Phage
+              Characterization Toolkit v3.2, <i>Staphylococcus aureus</i> release</a>, version
+              v3.2.3-MIOC-revision. Those two archives remain the software of record for the
+              studies that cite them. They are not superseded by this release and should not be
+              re-cited as PHORGELA.
+            </p>
+          </div>
         </div>
       </section>
 
